@@ -1,0 +1,11 @@
+body { font-family: Arial, sans-serif; margin: 20px; }
+
+h1 { color: #333; }
+
+img { max-width: 100%; height: auto; border: 1px solid #ddd; }
+
+p { line-height: 1.6; color: #555; }
+
+button { background-color: #4CAF50; color: white; padding: 10px 15px; border: none; cursor: pointer; font-size: 16px; }
+
+button:hover { background-color: #45a049; }
